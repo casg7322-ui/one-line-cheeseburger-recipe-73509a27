@@ -1,8 +1,8 @@
 # Crown+Heel, Oozy Cheese, Squishy-Hot (159 chars)
 
-![make.fun](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27.svg)
-![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/casg7322-ui/one-line-cheeseburger-recipe-73509a27/rank.svg)
-![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/casg7322-ui/one-line-cheeseburger-recipe-73509a27/reward.svg)
+[![make.fun](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
+[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/casg7322-ui/one-line-cheeseburger-recipe-73509a27/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
+[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/casg7322-ui/one-line-cheeseburger-recipe-73509a27/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
 
 A one-line (159 of 160 characters) recipe for a McDonald's-style
 cheeseburger, built around the classic build named precisely: toasted
